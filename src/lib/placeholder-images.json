@@ -1,3 +1,40 @@
 {
-  "placeholderImages": []
+  "placeholderImages": [
+    {
+      "id": "quran-study",
+      "description": "A person studying the Quran.",
+      "imageUrl": "https://images.unsplash.com/photo-1726226347716-43c040b7fa1d?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw0fHxxdXJhbiUyMGJvb2t8ZW58MHx8fHwxNzYxMTc2NzE0fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "quran book"
+    },
+    {
+      "id": "hadith-scroll",
+      "description": "An ancient scroll representing Hadith.",
+      "imageUrl": "https://images.unsplash.com/photo-1675135581864-90c05981a507?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw4fHxhbmNpZW50JTIwc2Nyb2xsfGVufDB8fHx8MTc2MTE3ODkwOXww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "ancient scroll"
+    },
+    {
+      "id": "islamic-architecture",
+      "description": "A grand mosque with beautiful architecture.",
+      "imageUrl": "https://images.unsplash.com/photo-1584551246679-0daf3d275d0f?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHxtb3NxdWUlMjBhcmNoaXRlY3R1cmV8ZW58MHx8fHwxNzYxMjI5NTM5fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "mosque architecture"
+    },
+    {
+      "id": "prayer-beads",
+      "description": "Prayer beads on a textured surface.",
+      "imageUrl": "https://images.unsplash.com/photo-1601824096525-954268b9eb72?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw0fHxwcmF5ZXIlMjBiZWFkc3xlbnwwfHx8fDE3NjEyNTQ4MDN8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "prayer beads"
+    },
+    {
+      "id": "kaaba-view",
+      "description": "A view of the Kaaba in Mecca.",
+      "imageUrl": "https://images.unsplash.com/photo-1641989210602-7c1efb2ff66c?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw4fHxtZWNjYSUyMGthYWJhfGVufDB8fHx8MTc2MTI3Njc4Nnww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "mecca kaaba"
+    },
+    {
+      "id": "islamic-calligraphy",
+      "description": "Elaborate Islamic calligraphy art.",
+      "imageUrl": "https://images.unsplash.com/photo-1658490250951-19794915f53c?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw3fHxpc2xhbWljJTIwY2FsbGlncmFwaHl8ZW58MHx8fHwxNzYxMjIxNDAwfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "islamic calligraphy"
+    }
+  ]
 }
